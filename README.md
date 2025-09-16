@@ -14,10 +14,10 @@ Multi-Chain Wallet Profiling Engine - 专业的区块链钱包分析工具，从
 ```
 mcwpe_project/
 ├── data/input_urls.txt         # 输入URL列表
-├── output/wallet_profiles.json # 输出画像数据
+├── output/                     # 输出目录
 ├── src/                        # 核心代码
+├── docs/                       # 文档
 ├── config.ini                  # API配置
-├── analysis_prompt.md          # 报告生成指令
 └── run.py                      # 运行脚本
 ```
 
@@ -59,16 +59,12 @@ mcwpe_project/
 ├── docs/                   # 项目文档
 ├── config/                 # 配置文件
 ├── tools/                  # 工具脚本
-├── scripts/                # 构建脚本
-├── docker/                 # 容器化配置
 ├── tests/                  # 测试文件
 ├── data/                   # 数据目录
 ├── output/                 # 输出目录
 ├── run.py                  # 主运行脚本
 └── README.md              # 项目说明
 ```
-
-详细结构说明请查看 [docs/PROJECT_STRUCTURE.md](docs/PROJECT_STRUCTURE.md)
 
 ## ⚙️ 配置说明
 
