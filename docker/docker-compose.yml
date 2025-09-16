@@ -2,7 +2,9 @@ version: '3.8'
 
 services:
   mcwpe:
-    build: .
+    build: 
+      context: ..
+      dockerfile: docker/Dockerfile
     container_name: mcwpe-analyzer
     volumes:
       # Mount configuration file

@@ -15,7 +15,7 @@ pip install -r requirements.txt
 
 ### 2. 配置API密钥
 ```bash
-cp config.ini.template config.ini
+cp config/config.ini.template config.ini
 # 编辑 config.ini，填入您的Etherscan API密钥
 ```
 
@@ -74,7 +74,7 @@ python run.py
 
 ### 管理历史文件
 ```bash
-python manage_outputs.py
+python tools/manage_outputs.py
 ```
 
 ### 查看URL提取统计

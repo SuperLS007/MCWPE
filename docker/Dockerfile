@@ -29,7 +29,7 @@ COPY --from=builder /root/.local /home/mcwpe/.local
 COPY src/ ./src/
 COPY run.py .
 COPY manage_outputs.py .
-COPY config.ini.template .
+COPY config/ ./config/
 COPY *.md ./
 
 # Create necessary directories

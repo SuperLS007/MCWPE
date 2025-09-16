@@ -30,7 +30,7 @@ install-dev: install
 
 setup:
 	@if [ ! -f config.ini ]; then \
-		cp config.ini.template config.ini; \
+		cp config/config.ini.template config.ini; \
 		echo "Created config.ini from template. Please edit it with your API key."; \
 	else \
 		echo "config.ini already exists."; \
@@ -63,7 +63,7 @@ clean:
 	rm -f *.log
 
 clean-output:
-	python manage_outputs.py
+	python tools/manage_outputs.py
 
 # Running targets
 run:

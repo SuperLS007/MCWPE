@@ -30,7 +30,7 @@
 
 ### 1. 复制配置模板
 ```bash
-cp config.ini.template config.ini
+cp config/config.ini.template config.ini
 ```
 
 ### 2. 编辑配置文件

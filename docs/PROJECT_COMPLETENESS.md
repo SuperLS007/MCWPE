@@ -58,7 +58,7 @@
 
 ## 🔍 **项目完整性检查结果**
 
-运行 `python check_project.py` 的结果：
+运行 `python tools/check_project.py` 的结果：
 
 - ✅ **配置文件**: 模板和实际文件都存在
 - ✅ **核心文件**: 所有10个核心模块完整

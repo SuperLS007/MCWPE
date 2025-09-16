@@ -49,7 +49,26 @@ python run.py
 
 - **防覆盖**: 每次运行都会生成带时间戳的新文件
 - **最新链接**: `*_latest.*` 文件始终指向最新版本
-- **管理工具**: 运行 `python manage_outputs.py` 查看和清理历史文件
+- **管理工具**: 运行 `python tools/manage_outputs.py` 查看和清理历史文件
+
+## 📁 项目结构
+
+```
+mcwpe_project/
+├── src/                    # 核心源代码
+├── docs/                   # 项目文档
+├── config/                 # 配置文件
+├── tools/                  # 工具脚本
+├── scripts/                # 构建脚本
+├── docker/                 # 容器化配置
+├── tests/                  # 测试文件
+├── data/                   # 数据目录
+├── output/                 # 输出目录
+├── run.py                  # 主运行脚本
+└── README.md              # 项目说明
+```
+
+详细结构说明请查看 [docs/PROJECT_STRUCTURE.md](docs/PROJECT_STRUCTURE.md)
 
 ## ⚙️ 配置说明
 

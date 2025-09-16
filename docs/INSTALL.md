@@ -26,7 +26,7 @@ cd mcwpe
 pip install -r requirements.txt
 
 # 3. 配置API密钥
-cp config.ini.template config.ini
+cp config/config.ini.template config.ini
 # 编辑 config.ini，将 YOUR_API_KEY_HERE 替换为您的实际Etherscan API密钥
 
 # 4. 运行
@@ -39,7 +39,7 @@ python run.py
 python setup.py install
 
 # 2. 配置
-cp config.ini.template config.ini
+cp config/config.ini.template config.ini
 # 编辑配置文件
 
 # 3. 运行
