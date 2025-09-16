@@ -1,0 +1,60 @@
+version: '3.8'
+
+services:
+  mcwpe:
+    build: .
+    container_name: mcwpe-analyzer
+    volumes:
+      # Mount configuration file
+      - ./config.ini:/app/config.ini:ro
+      # Mount data directory for caching
+      - ./data:/app/data
+      # Mount output directory
+      - ./output:/app/output
+      # Mount input URLs file
+      - ./data/input_urls.txt:/app/data/input_urls.txt:ro
+    environment:
+      # Override API key via environment variable (optional)
+      - ETHERSCAN_API_KEY=${ETHERSCAN_API_KEY:-}
+      # Set timezone
+      - TZ=UTC
+    restart: unless-stopped
+    # Resource limits
+    deploy:
+      resources:
+        limits:
+          memory: 1G
+          cpus: '0.5'
+        reservations:
+          memory: 256M
+          cpus: '0.1'
+    # Health check
+    healthcheck:
+      test: ["CMD", "python", "-c", "import src.config; print('OK')"]
+      interval: 30s
+      timeout: 10s
+      retries: 3
+      start_period: 10s
+
+  # Optional: Redis for advanced caching (future enhancement)
+  redis:
+    image: redis:7-alpine
+    container_name: mcwpe-redis
+    volumes:
+      - redis_data:/data
+    restart: unless-stopped
+    profiles:
+      - advanced
+    deploy:
+      resources:
+        limits:
+          memory: 256M
+          cpus: '0.2'
+
+volumes:
+  redis_data:
+    driver: local
+
+networks:
+  default:
+    name: mcwpe-network

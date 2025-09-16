@@ -1,0 +1,17 @@
+[API]
+# Etherscan V2 统一API密钥 (支持所有33条主网链)
+# 请将 YOUR_API_KEY_HERE 替换为您的实际API密钥
+ETHERSCAN_API_KEY = YOUR_API_KEY_HERE
+
+[SETTINGS]
+# API限制: 严格遵守5次/秒限制，设置为每0.25秒1次 (4次/秒)
+REQUEST_DELAY_SECONDS = 0.25
+CACHE_ENABLED = True
+MAX_RETRIES = 3
+TIMEOUT_SECONDS = 60
+# 每天最大调用数限制 (免费版100,000次/天，设置保守值)
+MAX_DAILY_CALLS = 95000
+
+[OUTPUT]
+JSON_INDENT = 4
+INCLUDE_SUMMARY = True
