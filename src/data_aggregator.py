@@ -226,7 +226,7 @@ class TransactionFetcher:
                             time.sleep(5)
                             if attempt < self.max_retries - 1:
                                 continue
-                            elif 'timeout' in str(detailed_error).lower() or 'server too busy' in str(detailed_error).lower():
+                        elif 'timeout' in str(detailed_error).lower() or 'server too busy' in str(detailed_error).lower():
                             wait_time = 2 ** attempt + 1  # 指数退避: 2, 5, 9秒
                             logger.warning(f"{chain}-{tx_type} 服务器繁忙或超时，等待{wait_time}秒后重试...")
                             time.sleep(wait_time)
